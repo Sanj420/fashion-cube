@@ -1,0 +1,6 @@
+node_modules
+.git
+.github
+.idea
+screen
+npm-debug.log
